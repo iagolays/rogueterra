@@ -14,14 +14,6 @@ Cada partida es única: los enemigos escalan con la dificultad, la tienda cambia
 
 ---
 
-## Capturas de pantalla
-
-| Pantalla de inicio | Selección de campeón | Combate | Mapa |
-|---|---|---|---|
-| *(próximamente)* | *(próximamente)* | *(próximamente)* | *(próximamente)* |
-
----
-
 ## Campeones disponibles
 
 | Campeón | Recurso | Estilo | Mecánica única |
